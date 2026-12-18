@@ -62,7 +62,7 @@ If Git asks for your identity, configure it once with `git config --global user.
 2. Open the repository on GitHub and select **Settings** → **Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**.
 4. Select the `main` branch and `/ (root)` folder, then click **Save**.
-5. Wait for the deployment to finish. Your site will be available at `https://YOUR-USERNAME.github.io/moneymate/` (replace the username with yours).
+5. Wait for the deployment to finish. Your site will be available at https://github.com/Joselin-Rubert/MERN-Stack
 
 ## Screenshots
 
