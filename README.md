@@ -178,13 +178,16 @@ npm run lint
 
 ## 14. Screenshots 
 <img width="1912" height="906" alt="image" src="https://github.com/user-attachments/assets/380a033d-f13f-449b-b67d-fd0e90af00d9" />
+<img width="1917" height="902" alt="image" src="https://github.com/user-attachments/assets/79bd0381-404e-4202-89de-bb8e96f64966" />
+<img width="1837" height="872" alt="image" src="https://github.com/user-attachments/assets/3acac3f8-c470-40be-aff4-2e576502d857" />
+
 
 
 ## 15. GitHub Repository Link
 https://github.com/Joselin-Rubert/MERN-Stack/tree/jozify-storefront
 
 ## 16. Live Deployment URL
-`https://your-project-name.vercel.app` (replace with your actual Vercel URL)
+https://mern-stack-zrvp.vercel.app/
 
 ## 17. Deployment Instructions (Vercel)
 1. Push your project to GitHub.
