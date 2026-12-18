@@ -69,7 +69,13 @@ If Git asks for your identity, configure it once with `git config --global user.
 Add screenshots of the dashboard here after running the application, for example:
 
 ```text
-![MoneyMate dashboard](screenshots/dashboard.png)
+<img width="1877" height="896" alt="image" src="https://github.com/user-attachments/assets/5d7b3f13-955f-4389-98b9-385ff0b7778f" />
+<img width="1870" height="901" alt="image" src="https://github.com/user-attachments/assets/dedcf2fc-aa22-4e13-803f-3a76c1e12b1e" />
+light mode
+<img width="1827" height="892" alt="image" src="https://github.com/user-attachments/assets/83ebfca9-66f4-4245-a526-7d64df2cd717" />
+
+
+
 ```
 
 ## AI tools
