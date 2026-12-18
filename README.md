@@ -176,20 +176,12 @@ npm run preview
 npm run lint
 ```
 
-## 14. Screenshots (Desktop and Mobile Placeholders)
-Add screenshots after running the project.
+## 14. Screenshots 
+<img width="1912" height="906" alt="image" src="https://github.com/user-attachments/assets/380a033d-f13f-449b-b67d-fd0e90af00d9" />
 
-### Desktop
-- `screenshots/home-desktop.png` (placeholder)
-- `screenshots/product-details-desktop.png` (placeholder)
-- `screenshots/cart-desktop.png` (placeholder)
-
-### Mobile
-- `screenshots/home-mobile.png` (placeholder)
-- `screenshots/cart-mobile.png` (placeholder)
 
 ## 15. GitHub Repository Link
-`https://github.com/your-username/your-repo-name` (replace with your actual repository link)
+https://github.com/Joselin-Rubert/MERN-Stack/tree/jozify-storefront
 
 ## 16. Live Deployment URL
 `https://your-project-name.vercel.app` (replace with your actual Vercel URL)
